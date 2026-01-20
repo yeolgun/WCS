@@ -34,6 +34,8 @@ Run the individual Python scripts as needed. For example:
 
 ```bash
 python Scrapers/ytu/ytu_company_scraper.py
+python itu_company_scraper_faster.py
+python itu_company_scraper_selenium.py
 python Scrapers/mail_catcher/website_mail_catcher.py
 ```
 
